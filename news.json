@@ -1,19 +1,35 @@
 {
-  "updated_at": "2026-12-05 02:13 UTC",
+  "updated_at": "2026-12-05 16:46 UTC",
   "summary": {
     "Funding": 4,
     "Acquisition": 3,
     "Product": 2,
-    "Startup": 3
+    "Startup": 5
   },
   "articles": [
     {
-      "title": "Is Indian edtech doing some soul-searching? | YourStory",
-      "summary": "India's established edtech companies are looking beyond enrolment growth. From AI and international expansion to acquisitions and institutional&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://yourstory.com/2026/12/is-indian-edtech-doing-some-soul-searching&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3xORl0N_ysMN9eNHg3aOFt",
+      "title": "$1.2 Billion loan deal lands Indian Startup in Delaware courtroom - The American Bazaar",
+      "summary": "The edtech company was among India's most valuable startups, buying companies across the world and sponsoring the Indian cricket team. It needed&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://americanbazaaronline.com/2026/12/05/1-2-billion-loan-deal-lands-indian-startup-in-delaware-courtroom-493900/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2jeF3hgkgv6KbdVDrpkq4f",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-04T07:37:57Z",
+      "published": "2026-12-05T11:53:34Z",
+      "category": "Startup"
+    },
+    {
+      "title": "Unacademy Co-Founder Gaurav Munjal To Raise $10 Million For Magic Inc",
+      "summary": "Consumer AI in content and gaming. The startup is positioned in consumer AI, which marks a shift from Munjal's edtech background. AirLearn acquisition&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://businessconnectindia.in/gaurav-munjal-magic-inc-ai-venture-10-million-funding/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2eQajkfK9I_G3eQ9EyFJtt",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-05T09:45:55Z",
       "category": "Acquisition"
+    },
+    {
+      "title": "Gaurav Munjal raises $11-M for new consumer AI startup Magic Inc: report | News",
+      "summary": "... co-founded edtech company Unacademy with Gaurav Munjal, has also invested in the company along with other angel investors including Groww&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ventureintelligence.com/private-equity/gaurav-munjal-raises-%2411-m-for-new-consumer-ai-startup-magic-inc:-report&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3E2e_kd9S-VAA3-qdX9Nm-",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-05T04:54:42Z",
+      "category": "Startup"
     },
     {
       "title": "ScrollEd wants to turn textbooks into TikTok",
