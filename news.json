@@ -1,35 +1,43 @@
 {
-  "updated_at": "2026-12-13 23:26 UTC",
+  "updated_at": "2026-12-15 04:24 UTC",
   "summary": {
-    "Funding": 4,
-    "Acquisition": 2,
-    "Product": 4,
+    "Funding": 5,
+    "Acquisition": 4,
+    "Product": 2,
     "Startup": 4
   },
   "articles": [
     {
-      "title": "'They couldn't give me money': Co-founder of edtech platform reveals omelette stall was his backup ...",
-      "summary": "An IIT Kharagpur graduate shared how his schoolteacher parents helped him crack JEE without coaching and always supported his dreams.",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.moneycontrol.com/news/trends/they-couldn-t-give-me-money-co-founder-of-edtech-platform-reveals-omelette-stall-was-his-backup-plan-14102627.html&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1ZJU3YPULruY7QQ4_X5cqM",
+      "title": "KAUST-supported startups raise $338 million | ETIH EdTech News",
+      "summary": "The Saudi graduate research university's latest assessment includes funding raised by 66 companies. One deal accounted for nearly 60% of the reported&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.edtechinnovationhub.com/news/kaust-supported-startups-raise-338-million-as-one-deal-accounts-for-nearly-60&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3ubYhyeP3Df7-WO540pgX9",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-13T08:03:17Z",
-      "category": "Product"
+      "published": "2026-12-15T01:01:21Z",
+      "category": "Funding"
     },
     {
-      "title": "Batchmates, Bhai-log and Family: The Trouble with Comfortable Co-founders | The Startup Shaadi",
-      "summary": "After a few years in jobs, they quit to start an edtech company. Fifty-fifty, no paperwork. &quot;We trust each other, yaar.&quot; For the first year, it&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://t.co/7kAiNhm2bT&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2f7vUbkex2HOPVvcPkyDVU",
+      "title": "Jo Academy Buys Iraqi Edtech Corrsy and Launches ULA Iraq - Arageek",
+      "summary": "Jo Academy, the Jordanian edtech company, has announced the acquisition of Corrsy, an edtech provider focused on Iraq, and the launch of ULA Iraq&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.arageek.com/en/jo-academy-buys-iraqi-edtech-corrsy-and-launches-ula-iraq&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1lZ9fJ4S5caQjZ55sgLjMy",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-13T04:13:15Z",
+      "published": "2026-12-14T16:56:08Z",
+      "category": "Acquisition"
+    },
+    {
+      "title": "Austin online education startup Aceable lands private equity buyer - The Business Journals",
+      "summary": "Blake Garrett is founder and CEO of Aceable, an education-technology startup helping people earn licenses and certifications online. Aceable. Brent&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bizjournals.com/austin/news/2026/12/14/edtech-startup-aceable-acquired-by-private-equity.html&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0gr6LlAxwSTtsRCtAf_iDv",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-14T16:34:07Z",
       "category": "Startup"
     },
     {
-      "title": "Webapphealing Announces the Launch of QueueOne Android Application, Expanding ... - Issuewire",
-      "summary": "Noida, Uttar Pradesh Dec 12, 2026 (Issuewire.com) - Webapphealing Technology Private Limited, a technology company focused on software development&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.issuewire.com/webapphealing-announces-the-launch-of-queueone-android-application-expanding-its-edtech-technology-ecosystem-1884372118317501&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2wRT8-xJkUuiWCV0cIqppS",
+      "title": "Jo Academy expands into Iraq with Corrsy acquisition - Wamda",
+      "summary": "Jordan-based edtech company Jo Academy has announced the acquisition of Iraqi-focused edtech startup Corrsy, alongside the launch of ULA...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.wamda.com/2026/12/jo-academy-expands-iraq-corrsy-acquisition&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2sHX9cK8wzrihJC8fLT5jc",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-12T14:58:22Z",
-      "category": "Product"
+      "published": "2026-12-14T14:09:24Z",
+      "category": "Acquisition"
     },
     {
       "title": "ScrollEd wants to turn textbooks into TikTok",
