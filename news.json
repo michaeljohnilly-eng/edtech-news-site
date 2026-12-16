@@ -1,35 +1,59 @@
 {
-  "updated_at": "2026-12-16 03:24 UTC",
+  "updated_at": "2026-12-16 18:37 UTC",
   "summary": {
-    "Funding": 4,
-    "Acquisition": 4,
-    "Product": 2,
-    "Startup": 4
+    "Funding": 5,
+    "Acquisition": 3,
+    "Product": 4,
+    "Startup": 5
   },
   "articles": [
     {
-      "title": "India's Star Teachers Trade Big Salaries for Startups - Industry Odisha",
-      "summary": "Coaching teachers edtech startups India ... Allen chief executive Nitin Kukreja said good teaching alone does not build an education company.",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.industryodisha.com/business/indias-star-teachers-trade-big-salaries-for-startups&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0KGIcMPJcEJ3sUgSja-uCq",
+      "title": "Cambium Learning Group Announces Two New Leadership Appointments and One Interim ...",
+      "summary": "The edtech company introduces new CFO, President of Cambium Assessment and Interim President of Lexia. DALLAS--(BUSINESS WIRE)--Cambium Learning&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.businesswire.com/news/home/20261216413978/en/Cambium-Learning-Group-Announces-Two-New-Leadership-Appointments-and-One-Interim-Role-Driving-Continued-Growth-and-Impact-in-K%25E2%2580%259312-Education%3Ffeedref%3DJjAwJuNHiystnCoBq_hl-XEemlDQ6NgDkiei3bSxnzGlJCVVeQL8sr5Wvng8AXxRSfe41V1BKA-b6v2ZVrSSNs-dUYKiDvY7XniNSqv88QcY1Ge_vf9QIMZ4alzIf_0HE01s4RTGeX_C4TDnN9C9Cg%253D%253D&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw11T6aeM2ydjFGRxbycUqrO",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-15T12:16:49Z",
+      "published": "2026-12-16T14:05:36Z",
+      "category": "Product"
+    },
+    {
+      "title": "Jo Academy Expands Into Iraq With Corrsy Acquisition - Cairo Scene",
+      "summary": "Jordanian edtech company Jo Academy has announced the acquisition of Iraqi-focused learning startup Corrsy and launched ULA Iraq,&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://cairoscene.com/Business/Jo-Academy-Expands-Into-Iraq-With-Corrsy-Acquisition&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2qAQ4Fz_V2ldz8INkNMXwJ",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-16T10:58:38Z",
+      "category": "Acquisition"
+    },
+    {
+      "title": "AI Math Education Startup Almighty Campus Raises Series A From CRIT Ventures",
+      "summary": "The company's in-house AI solution manages the whole learning process ... Korean EdTech Startup Teuida Secures Series A Funding from JB Investment&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://en.wowtale.net/2026/12/16/236515/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2ozv1u4WHjLb9gb4nXz-hA",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-16T09:16:57Z",
+      "category": "Funding"
+    },
+    {
+      "title": "Cantabria's first startup programme awards €6,400, led by AI edtech Clyra | Dealroom.co",
+      "summary": "What's the deal? The Cantabria Chamber of Commerce handed out €6,400 in total prizes at the first Impulsa Startup demo day on December 15, 2026.",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://app.dealroom.co/news/note/cantabria-s-first-startup-programme-awards-6-400-led-by-ai-edtech-clyra&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2BtcaBXxDLfQhOE7kN5vHg",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-16T07:50:30Z",
       "category": "Startup"
     },
     {
-      "title": "Jordan's Jo Academy announces Corrsy deal and launches Iraqi learning platform",
-      "summary": "Jo Academy acquired Corrsy to enter the Iraqi edtech market. The new ULA ... Jordanian education technology company Jo Academy announced the&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://goachronicle.com/jordans-jo-academy-announces-corrsy-deal-and-launches-iraqi-learning-platform/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2aEyba9KlQL0GGU-jPoLh_",
+      "title": "Award-Winning EdTech Startup Cerebro Expands to Canada, Bringing Unified School ...",
+      "summary": "From Left to Right: Cerebro CEO Dr. Justine Itugot together with Kickstart Ventures General Partner Mike Maté, a Canadian business delegate,&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.einnews.com/pr_news/962121452/award-winning-edtech-startup-cerebro-expands-to-canada-bringing-unified-school-management-system-to-canadian-educators&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw047INYrYDpsp69YJVCYUqN",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-15T12:12:38Z",
-      "category": "Acquisition"
+      "published": "2026-12-16T06:29:12Z",
+      "category": "Startup"
     },
     {
-      "title": "Jordan's Jo Academy acquires Iraqi edtech startup Corrsy",
-      "summary": "Baghdad (IraqiNews.com) – Jordanian educational technology company Jo Academy announced the purchase of Iraqi-focused edtech startup Corrsy, as&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.iraqinews.com/iraq/jordans-jo-academy-acquires-iraqi-edtech-startup-corrsy/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2ecgcvznge2oK3vqUCiXXl",
+      "title": "Jio Launches Smart School Programme To Expand Access To Affordable Education Technology",
+      "summary": "Jio, India's leading technology company has introduced Jio Smart School, an integrated technology solution designed to make digital transformation&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://in.mashable.com/tech/117358/jio-launches-smart-school-programme-to-expand-access-to-affordable-education-technology&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1NMFZqVntrL87IVZ75ANYA",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-15T07:56:30Z",
-      "category": "Acquisition"
+      "published": "2026-12-16T06:20:23Z",
+      "category": "Product"
     },
     {
       "title": "ScrollEd wants to turn textbooks into TikTok",
