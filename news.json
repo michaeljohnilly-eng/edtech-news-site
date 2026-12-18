@@ -1,12 +1,20 @@
 {
-  "updated_at": "2026-12-18 14:38 UTC",
+  "updated_at": "2026-12-18 23:18 UTC",
   "summary": {
-    "Funding": 6,
+    "Funding": 7,
     "Acquisition": 2,
     "Product": 2,
-    "Startup": 5
+    "Startup": 4
   },
   "articles": [
+    {
+      "title": "BCR Seed Starter joins Outcome1.AI's EUR 2.05 million pre-seed funding round",
+      "summary": "... edtech company Kinderpedia raises EUR 2.7 million to accelerate international expansion &middot; Investments &middot; Romanian edtech company Kinderpedia raises EUR&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://business-review.eu/investments/bcr-seed-starter-joins-outcome1-ais-eur-2-05-million-pre-seed-funding-round-304655&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2QdZjg7Pt0S_FiaCpkxqTq",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-18T14:44:19Z",
+      "category": "Funding"
+    },
     {
       "title": "Kira Raises $35M in Funding - The SaaS News",
       "summary": "Kira, a New York-based AI-native education technology company, has raised $35 million in new funding, including a Series B round co-led by NEA and&nbsp;...",
@@ -30,14 +38,6 @@
       "source": "Google Alert - Edtech Company",
       "published": "2026-12-18T06:53:25Z",
       "category": "Funding"
-    },
-    {
-      "title": "Korea Courts Global Founders, but a Startup's Nationality Tells Only Part of the Story",
-      "summary": "When Indian-born entrepreneur Pankaj Agarwal established an education technology company through Samsung Electronics' internal venture program in&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://koreatechdesk.com/foreign-founded-startups-korea-innovation-ecosystem&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3PKdKIKY0lMciJuFtAGgSI",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-17T21:02:55Z",
-      "category": "Startup"
     },
     {
       "title": "ScrollEd wants to turn textbooks into TikTok",
