@@ -1,83 +1,43 @@
 {
-  "updated_at": "2026-12-17 23:18 UTC",
+  "updated_at": "2026-12-18 14:38 UTC",
   "summary": {
-    "Funding": 9,
+    "Funding": 6,
     "Acquisition": 2,
-    "Product": 5,
-    "Startup": 4
+    "Product": 2,
+    "Startup": 5
   },
   "articles": [
     {
-      "title": "Presence's Kanga Platform Earns National Recognition for Simplifying Special Education ...",
-      "summary": "... education technology and the communication sciences and disorders field. The company won 2026 Tech &amp; Learning Awards of Excellence: Back to School&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.prnewswire.com/news-releases/presences-kanga-platform-earns-national-recognition-for-simplifying-special-education-related-service-delivery-302970258.html&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3hfKvcq_1vGyOk9qPbMMRe",
+      "title": "Kira Raises $35M in Funding - The SaaS News",
+      "summary": "Kira, a New York-based AI-native education technology company, has raised $35 million in new funding, including a Series B round co-led by NEA and&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thesaasnews.com/news/kira-raises-35m-series-b-other/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2DbhE6pFLZZRji5zERhHLh",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-17T15:11:50Z",
-      "category": "Product"
-    },
-    {
-      "title": "Tiger Global funds edtech firm GoGuardian - PEI Private Equity",
-      "summary": "GoGuardian, an edtech company, has raised $200 million in funding.",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.privateequityinternational.com/tiger-global-funds-edtech-firm-goguardian/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1INZ0n2xNgup07h3-J8KoD",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-17T13:34:50Z",
+      "published": "2026-12-18T08:28:17Z",
       "category": "Funding"
     },
     {
-      "title": "Vsure-Backed EdTech Startup Aaklan Records 6.25X Revenue Growth, Enters Top 50 at ...",
-      "summary": "AAKLAN IT Solutions Private Limited, a school-focused skill education company backed by Vsure Investment Affairs, has been selected among the Top&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.entrepreneurindia.com/blog/en/news/vsure-backed-edtech-startup-aaklan-records-625x-revenue-growth-enters-top-50-at-tata-social-enterprise-challenge.61630&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3U_sjYYutlPdbsumqDsDya",
+      "title": "Andrew Ng Backs Educational AI Startup Kira: Secures $35M Financing with 5x ARR Growth ...",
+      "summary": "... edtech companies. The company discloses that global education companies, universities, tutoring institutions, U.S. school districts, state-level&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://eu.36kr.com/en/p/4117189453989889&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3nVFWx6iwpd5V2JhKxITPu",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-17T13:10:53Z",
-      "category": "Funding"
-    },
-    {
-      "title": "Serbian Edtech Prepia Raises €3.27M to Expand Its AI Tutor for US Professional Exams",
-      "summary": "Belgrade-based edtech startup Prepia has raised a seed round led by Romania's GapMinder ... The company also plans to hire across product, growth and&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.therecursive.com/serbian-edtech-prepia-raises-eur3-27m-to-expand-its-ai-tutor-for-us-professional-exams/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3cKwPYp8fQRlGi8JE8SqTg",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-17T13:10:38Z",
-      "category": "Funding"
-    },
-    {
-      "title": "GapMinder leads $3.5M seed in Serbian edtech Prepia to give every exam candidate a ...",
-      "summary": "The funding will support Prepia's expansion into new professional fields and markets, extending its AI-powered tutoring as the company aims to grow&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://business-review.eu/tech/it/gapminder-leads-3-5m-seed-in-serbian-edtech-prepia-to-give-every-exam-candidate-a-personal-ai-tutor-304598&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0Zodbkqhg5KgIELwhZ1gir",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-17T12:39:18Z",
-      "category": "Funding"
-    },
-    {
-      "title": "A Multibagger Story in VSure's Portfolio: EdTech Startup Aaklan Achieves Multi-X Revenue ...",
-      "summary": "Supported by Vsure Investment Affairs' capital and strategic growth backing, the Jaipur-based school skill education company is scaling classroom&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.thewire.in/article/ptiprnews/a-multibagger-story-in-vsures-portfolio-edtech-startup-aaklan-achieves-multi-x-revenue-growth-in-a-year-ranks-among-the-top-50-of-17000-startups-at-the-tata-social-enterprise-challenge&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0OIULChI7eufb9vHGPE-ln",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-17T12:16:55Z",
-      "category": "Funding"
-    },
-    {
-      "title": "Manchester founder launches edtech subscription series following new IP dea",
-      "summary": "In 2023, the business secured £80,000 from Innovate UK, made up of £50,000 from its Inclusive Innovation Award and £30,000 from the DCMS Create Growth&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://aboutmanchester.co.uk/manchester-founder-launches-edtech-subscription-series-following-new-ip-dea/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2x-0eWuy0bvoZx6hbEoMqa",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-17T10:36:00Z",
-      "category": "Product"
-    },
-    {
-      "title": "Gapminder leads $3.5M round in Serbian edtech startup Prepia to grow its AI exam tutor",
-      "summary": "... edtech startup that offers an AI tutor for professional exam candidates. Inovo and Silicon Gardens also back the company. Prepia will use the&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://app.dealroom.co/news/feed/gapminder-leads-3-5m-round-in-serbian-edtech-startup-prepia-to-grow-its-ai-exam-tutor&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3145qgl6CSaUj52TYrAFB0",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-17T09:52:19Z",
+      "published": "2026-12-18T08:09:30Z",
       "category": "Startup"
     },
     {
-      "title": "Cambium Learning Group Announces Two New Leadership Appointments and One Interim ...",
-      "summary": "The edtech company introduces new CFO, President of Cambium Assessment and Interim President of Lexia. DALLAS, December 16, 2026--(BUSINESS&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/small-business/articles/cambium-learning-group-announces-two-140000997.html&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw11TmNnGybi5whnhJzmo-Fs",
+      "title": "A Multibagger Story in VSure's Portfolio EdTech Startup Aaklan Achieves Multi-X Revenue ...",
+      "summary": "Supported by Vsure Investment Affairs' capital and strategic growth backing, the Jaipur-based school skill education company is scaling classroom.",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.theweek.in/wire-updates/business/2026/12/17/a-multibagger-story-in-vsure-s-portfolio-edtech-startup-aaklan-achieves-multi-x-revenue-growth-in-a-year-ranks-among-the-top-50-of-17-000-startups-at-the-tata-social-enterprise-challenge.html&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3hx4JeYmBRM09f9yPlO6WK",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-17T00:26:51Z",
-      "category": "Product"
+      "published": "2026-12-18T06:53:25Z",
+      "category": "Funding"
+    },
+    {
+      "title": "Korea Courts Global Founders, but a Startup's Nationality Tells Only Part of the Story",
+      "summary": "When Indian-born entrepreneur Pankaj Agarwal established an education technology company through Samsung Electronics' internal venture program in&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://koreatechdesk.com/foreign-founded-startups-korea-innovation-ecosystem&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3PKdKIKY0lMciJuFtAGgSI",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-17T21:02:55Z",
+      "category": "Startup"
     },
     {
       "title": "ScrollEd wants to turn textbooks into TikTok",
