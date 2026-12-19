@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-18 23:18 UTC",
+  "updated_at": "2026-12-19 13:47 UTC",
   "summary": {
-    "Funding": 7,
+    "Funding": 6,
     "Acquisition": 2,
-    "Product": 2,
+    "Product": 3,
     "Startup": 4
   },
   "articles": [
+    {
+      "title": "Euan Blair warns of growing AI backlash in 2027 - BusinessCloud",
+      "summary": "... companies. Multiverse is the UK's only EdTech unicorn and has raised nearly $500m, with a most recent valuation of $2.1bn. Blair, who was included&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://businesscloud.co.uk/news/euan-blair-warns-of-growing-ai-backlash-in-2027/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3RXjw6_1C75Im-xEOFr5j_",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-19T03:03:24Z",
+      "category": "Funding"
+    },
+    {
+      "title": "Ola's $66-Million Default, OYO's ₹3350-Crore IPO: When Startup Debt Comes Due",
+      "summary": "The company had received investor interest worth approximately $1.5 ... In November, Byju's Alpha, a subsidiary of the Indian edtech company&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://openthemagazine.com/startups/olas-66-million-default-oyos-3350-crore-ipo-when-startup-debt-comes-due&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw12rUNyMgZHWNEyPdVuh9kB",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-18T22:42:24Z",
+      "category": "Startup"
+    },
+    {
+      "title": "Impactors Eases Teachers' Assessment Burden with AI… Wins Excellence Award at KERIS ...",
+      "summary": "AI teaching and assessment support platform Impact Space wins the top award in the company division of the 2026 Edtech Soft Lab Best Demonstration&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.venturesquare.net/en/1138583/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3ALNGIFGy8C4eLtMX48N-D",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-18T16:15:35Z",
+      "category": "Product"
+    },
     {
       "title": "BCR Seed Starter joins Outcome1.AI's EUR 2.05 million pre-seed funding round",
       "summary": "... edtech company Kinderpedia raises EUR 2.7 million to accelerate international expansion &middot; Investments &middot; Romanian edtech company Kinderpedia raises EUR&nbsp;...",
       "link": "https://www.google.com/url?rct=j&sa=t&url=https://business-review.eu/investments/bcr-seed-starter-joins-outcome1-ais-eur-2-05-million-pre-seed-funding-round-304655&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2QdZjg7Pt0S_FiaCpkxqTq",
       "source": "Google Alert - Edtech Company",
       "published": "2026-12-18T14:44:19Z",
-      "category": "Funding"
-    },
-    {
-      "title": "Kira Raises $35M in Funding - The SaaS News",
-      "summary": "Kira, a New York-based AI-native education technology company, has raised $35 million in new funding, including a Series B round co-led by NEA and&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thesaasnews.com/news/kira-raises-35m-series-b-other/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2DbhE6pFLZZRji5zERhHLh",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-18T08:28:17Z",
-      "category": "Funding"
-    },
-    {
-      "title": "Andrew Ng Backs Educational AI Startup Kira: Secures $35M Financing with 5x ARR Growth ...",
-      "summary": "... edtech companies. The company discloses that global education companies, universities, tutoring institutions, U.S. school districts, state-level&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://eu.36kr.com/en/p/4117189453989889&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3nVFWx6iwpd5V2JhKxITPu",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-18T08:09:30Z",
-      "category": "Startup"
-    },
-    {
-      "title": "A Multibagger Story in VSure's Portfolio EdTech Startup Aaklan Achieves Multi-X Revenue ...",
-      "summary": "Supported by Vsure Investment Affairs' capital and strategic growth backing, the Jaipur-based school skill education company is scaling classroom.",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.theweek.in/wire-updates/business/2026/12/17/a-multibagger-story-in-vsure-s-portfolio-edtech-startup-aaklan-achieves-multi-x-revenue-growth-in-a-year-ranks-among-the-top-50-of-17-000-startups-at-the-tata-social-enterprise-challenge.html&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3hx4JeYmBRM09f9yPlO6WK",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-18T06:53:25Z",
       "category": "Funding"
     },
     {
