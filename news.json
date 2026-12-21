@@ -1,26 +1,98 @@
 {
-  "updated_at": "2026-12-20 23:01 UTC",
+  "updated_at": "2026-12-21 17:30 UTC",
   "summary": {
-    "Funding": 4,
-    "Acquisition": 3,
-    "Product": 3,
-    "Startup": 3
+    "Funding": 10,
+    "Acquisition": 2,
+    "Product": 5,
+    "Startup": 5
   },
   "articles": [
     {
-      "title": "YourStory on X: &quot;Edtech company @PhysicswallahAP has acquired a 30% stake in ...",
-      "summary": "Edtech company @PhysicswallahAP has acquired a 30% stake in @CollegeVidya's parent company, Blackboard E-Learning, for ₹60.02 crore,&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/YourStoryCo/status/2134539644834587069&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2sfndhqv6CxJxR4uEXJvvx",
+      "title": "Lymph Labs Raises ₹38 Cr from upGrad for AI Doctor Platform - VOH Network",
+      "summary": "Indian AI healthcare startup Lymph Labs has raised ₹38 crore (approximately $4.1 million) from edtech company upGrad to develop an AI-powered medical&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://vohnetwork.com/news/finance/lymph-labs-38-crore-upgrad-ai-medical-platform-doctors&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw32ScIENIul9-q2IOE9eZ4X",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-20T07:35:38Z",
-      "category": "Acquisition"
+      "published": "2026-12-21T13:39:12Z",
+      "category": "Funding"
     },
     {
-      "title": "Nigerian Edtech Startup Launches Platform to Improve WAEC, JAMB Preparation",
-      "summary": "According to the company, the feature is designed to give students access to feedback even when a teacher is unavailable. Platform tracks students'&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://businessday.ng/news/article/nigerian-edtech-startup-launches-platform-to-improve-waec-jamb-preparation/%3Famp&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2-_xCAaDDD6axtXkYy5mC_",
+      "title": "YourStory on X: &quot;Edtech company @upGrad_edu has invested $4 million (approximately ...",
+      "summary": "Edtech company @upGrad_edu has invested $4 million (approximately ₹38 crore) in New Delhi-based medical AI startup @lymphlabs, marking its first&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/YourStoryCo/status/2134933449471603192&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3yWXD4Wh1NkG8yrAJL8i2l",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-19T19:25:32Z",
+      "published": "2026-12-21T09:01:52Z",
+      "category": "Startup"
+    },
+    {
+      "title": "upGrad invests ₹38 crore in medical AI startup Lymph Labs in first healthcare venture investment",
+      "summary": "... company looks to expand beyond its traditional education and career-development business ... Edtech company upGrad has invested ₹38 crore in Lymph Labs&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cnbctv18.com/business/startup/upgrad-invests-rs-38-crore-in-medical-ai-startup-lymph-labs-in-first-healthcare-venture-investment-20058027.htm&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3hZ_XKKyQQ3uW0p1NOislW",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-21T06:34:59Z",
+      "category": "Funding"
+    },
+    {
+      "title": "upGrad invests Rs 38 crore in medical AI startup Lymph Labs - The Economic Times",
+      "summary": "... edtech company's first venture investment and its entry into healthcare.Lymph Labs allows verified doctors to ask clinical questions in natural&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.economictimes.com/tech/funding/upgrad-invests-rs-38-crore-in-medical-ai-startup-lymph-labs/articleshow/136912740.cms&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0ihKQ5EbtUnGjdjegzvABw",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-21T06:28:16Z",
+      "category": "Funding"
+    },
+    {
+      "title": "upGrad Makes Its Venture Investment Debut With Lymph Labs - CIOL",
+      "summary": "EdTech company upGrad has invested ₹38 crore ($4 million) in Lymph Labs, an Indian DeepTech startup developing an AI-powered medical evidence&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ciol.com/startups/upgrad-makes-its-venture-investment-debut-with-lymph-labs-12931894&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3QEWnjOMRScHhhbQV2yC8X",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-21T05:24:38Z",
+      "category": "Funding"
+    },
+    {
+      "title": "India's Startup Story 2026: Funding, Unicorns, IPOs And Challenges That Defined The Year",
+      "summary": "In contrast, edtech company Unacademy, once valued at $3.44 billion, was acquired by UpGrad in an all-stock transaction valued at about $206 million.",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.news18.com/business/economy/indias-startup-story-2026-funding-unicorns-ipos-and-challenges-that-defined-the-year-10476147.html&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3vXd2twrSOFDeW7V_QEEds",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-21T05:20:57Z",
+      "category": "Funding"
+    },
+    {
+      "title": "AI deals keep VCs busy as investors line up over half a dozen bets in year-end funding sprint",
+      "summary": "From SMB finance and healthcare to edtech, wealthtech and stock ... The company is founded by Siddharth Mall, former co-founder of Playment.",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.moneycontrol.com/news/business/startup/ai-deals-keep-vcs-busy-as-investors-line-up-over-half-a-dozen-bets-in-year-end-funding-sprint-14108124.html&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0_yNNHXMklFH6ZpuVAbFpC",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-21T04:39:45Z",
+      "category": "Funding"
+    },
+    {
+      "title": "upGrad Invests Rs 38 Cr In AI Healthcare Startup Lymph Labs - BW Disrupt",
+      "summary": "Edtech company upGrad has invested Rs 38 crore in Lymph Labs, a deep-tech artificial intelligence (AI) startup developing a medical evidence&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bwdisrupt.com/article/upgrad-invests-rs-38-cr-in-ai-healthcare-startup-lymph-labs-639126&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1UIFU47Wd5lld1K5GUyGxS",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-21T04:22:10Z",
+      "category": "Startup"
+    },
+    {
+      "title": "ETIH Innovation Awards 2027: spotlight on Best Use of EdTech in Higher Education ...",
+      "summary": "Thesis SM developed the platform in close collaboration with the UK higher education sector. The company says it is designed to meet institutional,&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.edtechinnovationhub.com/news/etih-innovation-awards-2027-spotlight-on-best-use-of-edtech-in-higher-education-sponsored-by-thesis-sm&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2yoscje0Syh9Y4W1IOwJ4l",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-21T01:05:57Z",
+      "category": "Product"
+    },
+    {
+      "title": "After A Decade-Long Stint, Gaurav Munjal To Step Down As Unacademy CEO - Dailyhunt",
+      "summary": "... edtech platform. Unacademy chief business officer Kumar was vice president of business until 2025 before taking over the role as CBO. Prior to&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.dailyhunt.in/news/india/english/inc42-epaper-inc/after%2Ba%2Bdecadelong%2Bstint%2Bgaurav%2Bmunjal%2Bto%2Bstep%2Bdown%2Bas%2Bunacademy%2Bceo-newsid-n733458488&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1Pfk-iy-a8jnP0CIILw04C",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-20T19:19:21Z",
+      "category": "Product"
+    },
+    {
+      "title": "Neeraj Kainth - Founder &amp; Former CEO, QuickLaunch | YesPress",
+      "summary": "higher-education · edtechRead → Company Unifyed Education · Saas · Enterprise Unifyed Colleges can buy one app for everything from class&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://yespress.io/neeraj-kainth&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3zC01tIddBYSSh36YZb4KZ",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-20T04:10:41Z",
       "category": "Product"
     },
     {
