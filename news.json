@@ -1,12 +1,68 @@
 {
-  "updated_at": "2026-12-22 01:57 UTC",
+  "updated_at": "2026-12-22 15:30 UTC",
   "summary": {
-    "Funding": 10,
+    "Funding": 5,
     "Acquisition": 2,
-    "Product": 3,
+    "Product": 7,
     "Startup": 5
   },
   "articles": [
+    {
+      "title": "Academics launch international education events company with AI-powered recruitment model",
+      "summary": "Italian edtech company UniMeet aims to rethink the traditional university fair. Its new model combines face-to-face student recruitment with AI&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://monitor.icef.com/2026/12/academics-launch-international-education-events-company-with-ai-powered-recruitment-model/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3KZ68EFnvRCWz29Mmw6KOr",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-22T12:32:31Z",
+      "category": "Product"
+    },
+    {
+      "title": "Bodhan AI launches four foundational models to strengthen AI infrastructure for education",
+      "summary": "enabling Indian EdTech companies, technology developers, educational institutions and government platforms to develop solutions suited to our&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://enterpriseai.economictimes.indiatimes.com/news/industry/bodhan-ai-launches-four-foundational-models-to-strengthen-ai-infrastructure-for-education/136947008%3Futm_source%3Dlatest_news%26utm_medium%3DlatestNews&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2h8FN2nydWARPKYHng-mF3",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-22T10:22:16Z",
+      "category": "Product"
+    },
+    {
+      "title": "South Korea's ITcen Entec Invests in FitTech, Launches EdTech Alliance to Target Classroom AI",
+      "summary": "South Korea's ITcen Entec has signed an investment agreement with edtech company FitTech and launched an education-sector coalition, the ITcen…",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com/news/6bbf3066-79d9-4b5f-9ee6-23b5e1323760&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1tqgTGTcAXqI_WJOR8UcBl",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-22T07:32:12Z",
+      "category": "Funding"
+    },
+    {
+      "title": "Regent Education - Financial Aid Automation | YesPress",
+      "summary": "higher-education · edtechRead → Company Campus Management Corp ... The company says its platform now processes more than $3 billion in aid&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://yespress.io/regent-education&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0yyWKQ5Z2yMK9l6bg63zEz",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-22T01:49:46Z",
+      "category": "Product"
+    },
+    {
+      "title": "Packback - AI for the curious classroom - YesPress",
+      "summary": "higher-education · edtechRead → Company Full Measure Education ... The discussion platform launched in 2016, and the rental company gave way to a&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://yespress.io/packback&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw22A4XyFVSRKPhTeOc8WBKI",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-22T00:20:07Z",
+      "category": "Product"
+    },
+    {
+      "title": "upGrad Backs Lymph Labs with ₹38 Cr to Build AI for Indian Doctors",
+      "summary": "Edtech company upGrad has invested ₹38 crore ($4.1 million) in Lymph Labs, a deep tech artificial intelligence (AI) startup building a medical&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://analyticsindiamag.com/ai-news/upgrad-invests-38-crore-411-million-in-lymph-labs-to-build-medical-ai-platform-for-indian-doctors&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw17vp7WtX4J1j9SpZ9rGvNu",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-21T22:38:56Z",
+      "category": "Startup"
+    },
+    {
+      "title": "Nigerian edtech startup uses AI to ease workload | The National Cape Town - PressReader",
+      "summary": "... education technology business. Ikechukwu says he encountered the administrative burden directly when he worked as a teacher in 2024. Preparing&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.pressreader.com/south-africa/the-national-cape-town/20261221/281711211779847&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1RUN5VqGLi8t4XTFvw5kef",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-21T20:22:52Z",
+      "category": "Startup"
+    },
     {
       "title": "'Positive social impact': Brisbane tech exec launches AI kids' experience - SMH",
       "summary": "Its creator, Chris Eigeland, is a software CEO whose Logan-based edtech company, Go1, supplies education services to more than 10,000 companies&nbsp;...",
@@ -14,70 +70,6 @@
       "source": "Google Alert - Edtech Company",
       "published": "2026-12-21T19:13:35Z",
       "category": "Product"
-    },
-    {
-      "title": "Lymph Labs Raises ₹38 Cr from upGrad for AI Doctor Platform - VOH Network",
-      "summary": "Indian AI healthcare startup Lymph Labs has raised ₹38 crore (approximately $4.1 million) from edtech company upGrad to develop an AI-powered medical&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://vohnetwork.com/news/finance/lymph-labs-38-crore-upgrad-ai-medical-platform-doctors&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw32ScIENIul9-q2IOE9eZ4X",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-21T13:39:12Z",
-      "category": "Funding"
-    },
-    {
-      "title": "YourStory on X: &quot;Edtech company @upGrad_edu has invested $4 million (approximately ...",
-      "summary": "Edtech company @upGrad_edu has invested $4 million (approximately ₹38 crore) in New Delhi-based medical AI startup @lymphlabs, marking its first&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/YourStoryCo/status/2134933449471603192&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3yWXD4Wh1NkG8yrAJL8i2l",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-21T09:01:52Z",
-      "category": "Startup"
-    },
-    {
-      "title": "upGrad invests ₹38 crore in medical AI startup Lymph Labs in first healthcare venture investment",
-      "summary": "... company looks to expand beyond its traditional education and career-development business ... Edtech company upGrad has invested ₹38 crore in Lymph Labs&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cnbctv18.com/business/startup/upgrad-invests-rs-38-crore-in-medical-ai-startup-lymph-labs-in-first-healthcare-venture-investment-20058027.htm&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3hZ_XKKyQQ3uW0p1NOislW",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-21T06:34:59Z",
-      "category": "Funding"
-    },
-    {
-      "title": "upGrad invests Rs 38 crore in medical AI startup Lymph Labs - The Economic Times",
-      "summary": "... edtech company's first venture investment and its entry into healthcare.Lymph Labs allows verified doctors to ask clinical questions in natural&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.economictimes.com/tech/funding/upgrad-invests-rs-38-crore-in-medical-ai-startup-lymph-labs/articleshow/136912740.cms&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0ihKQ5EbtUnGjdjegzvABw",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-21T06:28:16Z",
-      "category": "Funding"
-    },
-    {
-      "title": "upGrad Makes Its Venture Investment Debut With Lymph Labs - CIOL",
-      "summary": "EdTech company upGrad has invested ₹38 crore ($4 million) in Lymph Labs, an Indian DeepTech startup developing an AI-powered medical evidence&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ciol.com/startups/upgrad-makes-its-venture-investment-debut-with-lymph-labs-12931894&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3QEWnjOMRScHhhbQV2yC8X",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-21T05:24:38Z",
-      "category": "Funding"
-    },
-    {
-      "title": "India's Startup Story 2026: Funding, Unicorns, IPOs And Challenges That Defined The Year",
-      "summary": "In contrast, edtech company Unacademy, once valued at $3.44 billion, was acquired by UpGrad in an all-stock transaction valued at about $206 million.",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.news18.com/business/economy/indias-startup-story-2026-funding-unicorns-ipos-and-challenges-that-defined-the-year-10476147.html&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3vXd2twrSOFDeW7V_QEEds",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-21T05:20:57Z",
-      "category": "Funding"
-    },
-    {
-      "title": "AI deals keep VCs busy as investors line up over half a dozen bets in year-end funding sprint",
-      "summary": "From SMB finance and healthcare to edtech, wealthtech and stock ... The company is founded by Siddharth Mall, former co-founder of Playment.",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.moneycontrol.com/news/business/startup/ai-deals-keep-vcs-busy-as-investors-line-up-over-half-a-dozen-bets-in-year-end-funding-sprint-14108124.html&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0_yNNHXMklFH6ZpuVAbFpC",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-21T04:39:45Z",
-      "category": "Funding"
-    },
-    {
-      "title": "upGrad Invests Rs 38 Cr In AI Healthcare Startup Lymph Labs - BW Disrupt",
-      "summary": "Edtech company upGrad has invested Rs 38 crore in Lymph Labs, a deep-tech artificial intelligence (AI) startup developing a medical evidence&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bwdisrupt.com/article/upgrad-invests-rs-38-cr-in-ai-healthcare-startup-lymph-labs-639126&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1UIFU47Wd5lld1K5GUyGxS",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-21T04:22:10Z",
-      "category": "Startup"
     },
     {
       "title": "ScrollEd wants to turn textbooks into TikTok",
