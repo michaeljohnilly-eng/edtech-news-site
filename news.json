@@ -1,66 +1,18 @@
 {
-  "updated_at": "2026-12-23 00:07 UTC",
+  "updated_at": "2026-12-23 15:27 UTC",
   "summary": {
-    "Funding": 5,
+    "Funding": 4,
     "Acquisition": 2,
-    "Product": 6,
-    "Startup": 5
+    "Product": 2,
+    "Startup": 4
   },
   "articles": [
     {
-      "title": "Academics launch international education events company with AI-powered recruitment model",
-      "summary": "Italian edtech company UniMeet aims to rethink the traditional university fair. Its new model combines face-to-face student recruitment with AI&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://monitor.icef.com/2026/12/academics-launch-international-education-events-company-with-ai-powered-recruitment-model/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3KZ68EFnvRCWz29Mmw6KOr",
+      "title": "Scaler bets big on physical classrooms in the AI age, unveils 20-acre Bengaluru campus",
+      "summary": "Edtech startup Scaler, which built its business around online ... Of the Rs 3,000 crore earmarked under its 'Scaler 2056' plan, the company&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.moneycontrol.com/technology/scaler-bets-big-on-physical-classrooms-in-the-ai-age-unveils-20-acre-bengaluru-campus-article-14109981.html&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0xxfxP123y-NSuJeSoTem-",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-22T12:32:31Z",
-      "category": "Product"
-    },
-    {
-      "title": "Bodhan AI launches four foundational models to strengthen AI infrastructure for education",
-      "summary": "enabling Indian EdTech companies, technology developers, educational institutions and government platforms to develop solutions suited to our&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://enterpriseai.economictimes.indiatimes.com/news/industry/bodhan-ai-launches-four-foundational-models-to-strengthen-ai-infrastructure-for-education/136947008%3Futm_source%3Dlatest_news%26utm_medium%3DlatestNews&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2h8FN2nydWARPKYHng-mF3",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-22T10:22:16Z",
-      "category": "Product"
-    },
-    {
-      "title": "South Korea's ITcen Entec Invests in FitTech, Launches EdTech Alliance to Target Classroom AI",
-      "summary": "South Korea's ITcen Entec has signed an investment agreement with edtech company FitTech and launched an education-sector coalition, the ITcen…",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com/news/6bbf3066-79d9-4b5f-9ee6-23b5e1323760&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1tqgTGTcAXqI_WJOR8UcBl",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-22T07:32:12Z",
-      "category": "Funding"
-    },
-    {
-      "title": "Regent Education - Financial Aid Automation | YesPress",
-      "summary": "higher-education · edtechRead → Company Campus Management Corp ... The company says its platform now processes more than $3 billion in aid&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://yespress.io/regent-education&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0yyWKQ5Z2yMK9l6bg63zEz",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-22T01:49:46Z",
-      "category": "Product"
-    },
-    {
-      "title": "Packback - AI for the curious classroom - YesPress",
-      "summary": "higher-education · edtechRead → Company Full Measure Education ... The discussion platform launched in 2016, and the rental company gave way to a&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://yespress.io/packback&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw22A4XyFVSRKPhTeOc8WBKI",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-22T00:20:07Z",
-      "category": "Product"
-    },
-    {
-      "title": "upGrad Backs Lymph Labs with ₹38 Cr to Build AI for Indian Doctors",
-      "summary": "Edtech company upGrad has invested ₹38 crore ($4.1 million) in Lymph Labs, a deep tech artificial intelligence (AI) startup building a medical&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://analyticsindiamag.com/ai-news/upgrad-invests-38-crore-411-million-in-lymph-labs-to-build-medical-ai-platform-for-indian-doctors&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw17vp7WtX4J1j9SpZ9rGvNu",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-21T22:38:56Z",
-      "category": "Startup"
-    },
-    {
-      "title": "Nigerian edtech startup uses AI to ease workload | The National Cape Town - PressReader",
-      "summary": "... education technology business. Ikechukwu says he encountered the administrative burden directly when he worked as a teacher in 2024. Preparing&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.pressreader.com/south-africa/the-national-cape-town/20261221/281711211779847&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1RUN5VqGLi8t4XTFvw5kef",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-21T20:22:52Z",
+      "published": "2026-12-23T09:51:26Z",
       "category": "Startup"
     },
     {
