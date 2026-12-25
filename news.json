@@ -1,43 +1,19 @@
 {
-  "updated_at": "2026-12-25 15:25 UTC",
+  "updated_at": "2026-12-25 23:39 UTC",
   "summary": {
     "Funding": 4,
-    "Acquisition": 4,
-    "Product": 2,
-    "Startup": 5
+    "Acquisition": 2,
+    "Product": 3,
+    "Startup": 3
   },
   "articles": [
     {
-      "title": "Bengaluru medical edtech startup MedGurukul receives ElevenLabs startup grant",
-      "summary": "Ken Prasaad, Co-Founder, said grants of this kind are necessary for the company's growth, and that the credits will allow it to scale doctor-verified,&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://propnewstime.com/latestnewsstories/NDM1NjA%3D/bengaluru-medical-edtech-startup-medgurukul-receives-elevenlabs-startup-grant&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2nCuU7y6Km_EK_8EmG6LR3",
+      "title": "Unacademy co-founders Roman Saini, Sumit Jain launch Longshot Capital - Mint",
+      "summary": "The deal marked a steep decline from Unacademy's peak valuation of $3.4 billion in 2021, when the edtech company was backed by investors including&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.livemint.com/companies/news/unacademy-co-founders-roman-saini-sumit-jain-launch-longshot-capital-rs-700-cr-fund-to-back-ai-and-deeptech-startups-11798203187162.html&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1oFSdJoX5jbBZNph7CERMU",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-24T18:50:19Z",
-      "category": "Startup"
-    },
-    {
-      "title": "Unacademy's Roman Saini and Sumit Jain launch Rs 700 crore AI, deeptech fund",
-      "summary": "... edtech company. At Unacademy, he led Graphy, the group's software platform for educators and creators, and acquired Spayee to strengthen it&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://indianstartupnews.com/news/unacademys-roman-saini-and-sumit-jain-launch-rs-700-crore-ai-deeptech-fund-12943627&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0GbIZjFpjDVPc7f5TaUJv0",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-24T14:53:35Z",
-      "category": "Acquisition"
-    },
-    {
-      "title": "Unacademy Co-Founders Introduce Rs 700 Cr Longshot Capital Fund For AI, Deeptech Startups",
-      "summary": "The deal valued the edtech company at Rs 1,955 crore, significantly below its peak valuation of USD 3.5 billion in 2021. Founded in 2015 by Gaurav&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bwdisrupt.com/article/unacademy-co-founders-introduce-rs-700-cr-longshot-capital-fund-for-ai-deeptech-startups-639837&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1JxhpW8htppM8hnxEzmCZV",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-24T14:50:02Z",
-      "category": "Startup"
-    },
-    {
-      "title": "Unacademy Co-Founders Roman Saini and Sumit Jain Launch AI-Focused Venture Fund ...",
-      "summary": "The launch of Longshot Capital comes amid significant changes at Unacademy. In September 2026, the edtech company was acquired by upGrad through an&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.indianstartuptimes.com/news/unacademy-co-founders-roman-saini-and-sumit-jain-launch-ai-focused-venture-fund-longshot-capital/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0BYZAooaUPX4XVAiV9t9xs",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-24T12:32:54Z",
-      "category": "Acquisition"
+      "published": "2026-12-25T13:48:37Z",
+      "category": "Product"
     },
     {
       "title": "ScrollEd wants to turn textbooks into TikTok",
