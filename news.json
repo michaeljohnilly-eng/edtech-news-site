@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-12-27 23:26 UTC",
+  "updated_at": "2026-12-28 18:27 UTC",
   "summary": {
-    "Funding": 4,
+    "Funding": 6,
     "Acquisition": 2,
     "Product": 4,
-    "Startup": 4
+    "Startup": 5
   },
   "articles": [
+    {
+      "title": "AI is reshaping engineering jobs, but edtech startup Scaler sees a bigger opportunity",
+      "summary": "But as AI reshapes software jobs, what skills will employers value? Co-founder Abhimanyu Saxena says AI-skilled graduates will command a premium, even",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cnbctv18.com/videos/business/startup/edtech-startup-scaler-ai-engineering-education-opportunity-20061704.htm&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1wq53NgtNymfFomc-_7RzN",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-28T14:29:33Z",
+      "category": "Startup"
+    },
+    {
+      "title": "WonderMind raises multimillion-dollar Series A for Southeast Asian K12 edtech expansion",
+      "summary": "Singapore-based WonderMind, a K12 edtech company focused on Southeast Asia, has raised a Series A round of several million dollars.",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://app.dealroom.co/news/feed/wondermind-raises-multimillion-dollar-series-a-for-southeast-asian-k12-edtech-expansion&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2zBawWopnAyw1VxSSIe5R4",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-28T10:21:48Z",
+      "category": "Funding"
+    },
+    {
+      "title": "Glorang Raises $6.7M in Funding - The SaaS News",
+      "summary": "South Korean education technology company Glorang has raised US$6.7 million in new funding to support its growth. This investment brings the&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thesaasnews.com/news/glorang-raises-6-7m-unknown/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1i3FGNJNYDsaaQGrudZabK",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-28T05:45:06Z",
+      "category": "Funding"
+    },
     {
       "title": "Ed-tech platform Simplilearn expands AI-led upskilling programmes - Deccan Herald",
       "summary": "Upskilling platform: Co-founder Kashyap Dalal says the Bengaluru-headquartered ed-tech firm has integrated artificial intelligence into its&nbsp;...",
