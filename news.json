@@ -1,34 +1,58 @@
 {
-  "updated_at": "2026-12-29 02:44 UTC",
+  "updated_at": "2026-12-29 16:10 UTC",
   "summary": {
-    "Funding": 6,
-    "Acquisition": 2,
-    "Product": 2,
-    "Startup": 4
+    "Funding": 5,
+    "Acquisition": 4,
+    "Product": 3,
+    "Startup": 5
   },
   "articles": [
     {
-      "title": "AI is reshaping engineering jobs, but edtech startup Scaler sees a bigger opportunity",
-      "summary": "But as AI reshapes software jobs, what skills will employers value? Co-founder Abhimanyu Saxena says AI-skilled graduates will command a premium, even",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cnbctv18.com/videos/business/startup/edtech-startup-scaler-ai-engineering-education-opportunity-20061704.htm&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1wq53NgtNymfFomc-_7RzN",
+      "title": "PhysicsWallah To Acquire Majority Stake In SmartSchool - Inc42",
+      "summary": "... edtech company SmartSchool Education in a multi-tranche deal. On an expansion spree, this is PW's third edtech acquisition within the month of&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2WTKdbakdFMTrYXGvgptK2",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-28T14:29:33Z",
+      "published": "2026-12-29T14:57:51Z",
+      "category": "Acquisition"
+    },
+    {
+      "title": "PhysicsWallah to acquire 65.85% stake in SmartSchool Education - Entrackr",
+      "summary": "Edtech unicorn PhysicsWallah (PW) has approved the acquisition of up to 65.85% stake in SmartSchool Education Limited in six tranches,&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://entrackr.com/news/physicswallah-to-acquire-6585-stake-in-smartschool-education-12961296&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1wdnk4OcY4gVTen_TkgnxR",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-29T14:33:53Z",
+      "category": "Acquisition"
+    },
+    {
+      "title": "Exclusive: Masai School valuation surges 2.5X to Rs 1,050 Cr in new round - Entrackr",
+      "summary": "Edtech startup Masai School is set to raise a fresh round led by new ... The company focuses on providing industry-relevant skills and career&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://entrackr.com/exclusive/exclusive-masai-school-valuation-surges-25x-to-rs-1050-cr-in-new-round-12960280&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1iZ9bThTZo9LvaUD6LKseO",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-29T13:47:34Z",
       "category": "Startup"
     },
     {
-      "title": "WonderMind raises multimillion-dollar Series A for Southeast Asian K12 edtech expansion",
-      "summary": "Singapore-based WonderMind, a K12 edtech company focused on Southeast Asia, has raised a Series A round of several million dollars.",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://app.dealroom.co/news/feed/wondermind-raises-multimillion-dollar-series-a-for-southeast-asian-k12-edtech-expansion&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2zBawWopnAyw1VxSSIe5R4",
+      "title": "Top 10 Best Startups In Mysore In 2027 - Inventiva",
+      "summary": "Excelsoft Technologies is a Mysuru-headquartered education technology company specialising in digital learning, assessment and examination solutions.",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.inventiva.co.in/trends/top-10-best-startups-in-mysore-in-2027/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1w34rwH-jklhbUoNJzfK_t",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-28T10:21:48Z",
-      "category": "Funding"
+      "published": "2026-12-29T09:03:11Z",
+      "category": "Startup"
     },
     {
-      "title": "Glorang Raises $6.7M in Funding - The SaaS News",
-      "summary": "South Korean education technology company Glorang has raised US$6.7 million in new funding to support its growth. This investment brings the&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thesaasnews.com/news/glorang-raises-6-7m-unknown/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1i3FGNJNYDsaaQGrudZabK",
+      "title": "NVEX Unveils Korean-Learning App DO:MAL, Targets Latin America and APAC",
+      "summary": "The launch is part of a strategy to expand the edtech expertise and business ... The company continues to pursue the integration of edtech and tourism&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.kspost.biz/en-us/articles/3520&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw09SEYDnAWIrPAecgI3n5ri",
       "source": "Google Alert - Edtech Company",
-      "published": "2026-12-28T05:45:06Z",
+      "published": "2026-12-29T05:31:34Z",
+      "category": "Product"
+    },
+    {
+      "title": "Glorang Raises $6.7M to Expand Podo and Gguge - SaasRise",
+      "summary": "South Korean edtech company Glorang has raised about $6.7 million, or 9 billion won, according to WOWTALE, which reported the round on December 23&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.saasrise.com/news/glorang-raises-6-7m-in-funding-8aatsw&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1o58R-pmx4ABsZrijhADMO",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-29T00:54:58Z",
       "category": "Funding"
     },
     {
