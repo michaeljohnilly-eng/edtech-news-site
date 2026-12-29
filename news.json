@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28 18:27 UTC",
+  "updated_at": "2026-12-29 02:44 UTC",
   "summary": {
     "Funding": 6,
     "Acquisition": 2,
-    "Product": 4,
-    "Startup": 5
+    "Product": 2,
+    "Startup": 4
   },
   "articles": [
     {
@@ -30,30 +30,6 @@
       "source": "Google Alert - Edtech Company",
       "published": "2026-12-28T05:45:06Z",
       "category": "Funding"
-    },
-    {
-      "title": "Ed-tech platform Simplilearn expands AI-led upskilling programmes - Deccan Herald",
-      "summary": "Upskilling platform: Co-founder Kashyap Dalal says the Bengaluru-headquartered ed-tech firm has integrated artificial intelligence into its&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.deccanherald.com/business/companies/ed-tech-platform-simplilearn-expands-ai-led-upskilling-programmes-4269313&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3cJ4Q5MTQHS6NbCgJC-I69",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-27T22:48:28Z",
-      "category": "Product"
-    },
-    {
-      "title": "AI opens new market for edtech startups in universities - The Financial Express",
-      "summary": "These companies provide generative AI (GenAI) modules, coding labs, AI-powered learning tools, smart classrooms and industry instructors, among other&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.financialexpress.com/jobs-career/education/ai-opens-new-market-for-edtech-startups-in-universities/4420451/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0lRf3eeaM1JJ1VVFREmKEp",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-27T19:55:20Z",
-      "category": "Startup"
-    },
-    {
-      "title": "Best of 2026: ShinyHunters Claims Responsibility for Breach of EdTech Company Instructure",
-      "summary": "Instructure, an education technology company that offers the popular Canvas learning platform, is the latest victim of the prolific ShinyHunters&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://securityboulevard.com/2026/12/best-of-2026-shinyhunters-claims-responsibility-for-breach-of-edtech-company-instructure/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw246psczwxSBE8L5h272xvt",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-27T18:16:33Z",
-      "category": "Product"
     },
     {
       "title": "ScrollEd wants to turn textbooks into TikTok",
