@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-12-29 16:10 UTC",
+  "updated_at": "2026-12-30 01:08 UTC",
   "summary": {
-    "Funding": 5,
-    "Acquisition": 4,
-    "Product": 3,
+    "Funding": 4,
+    "Acquisition": 7,
+    "Product": 2,
     "Startup": 5
   },
   "articles": [
+    {
+      "title": "PhysicsWallah to acquire up to 65.85% stake in SmartSchool Education, expand K-12 presence",
+      "summary": "PhysicsWallah's acquisition spree continues with proposed 65.85% stake in SmartSchool Noida: Edtech company PhysicsWallah (PW) announced that it&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://education.economictimes.indiatimes.com/news/edutech/physicswallah-to-acquire-up-to-65-85-per-cent-stake-in-smartschool-education-expand-k-12-presence/137148012&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3uzJ0a8p-0eTiI8VzI4MAE",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-29T19:53:58Z",
+      "category": "Acquisition"
+    },
+    {
+      "title": "PhysicsWallah lines up third acquisition in December - The Financial Express",
+      "summary": "PhysicsWallah will acquire up to 65.85% in classroom technology provider SmartSchool Education in a phased all-cash deal, giving the edtech company a&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.financialexpress.com/business/industry-physicswallah-lines-up-third-acquisition-in-december-4421842/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0wdmkSiS71887PHN21MTtx",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-29T17:52:16Z",
+      "category": "Acquisition"
+    },
+    {
+      "title": "PhysicsWallah to acquire digital learning platform SmartSchool - YourStory.com",
+      "summary": "Listed edtech company PhysicsWallah (PW) plans to acquire SmartSchool, a digital technology platform focused on K-12 students, and strengthen its&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://yourstory.com/2026/12/physicswallah-to-acquire-digital-learning-platform-smartschool&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw2Yrdcxkwl3zg52NuwppGYq",
+      "source": "Google Alert - Edtech Company",
+      "published": "2026-12-29T17:40:45Z",
+      "category": "Acquisition"
+    },
     {
       "title": "PhysicsWallah To Acquire Majority Stake In SmartSchool - Inc42",
       "summary": "... edtech company SmartSchool Education in a multi-tranche deal. On an expansion spree, this is PW's third edtech acquisition within the month of&nbsp;...",
@@ -38,22 +62,6 @@
       "source": "Google Alert - Edtech Company",
       "published": "2026-12-29T09:03:11Z",
       "category": "Startup"
-    },
-    {
-      "title": "NVEX Unveils Korean-Learning App DO:MAL, Targets Latin America and APAC",
-      "summary": "The launch is part of a strategy to expand the edtech expertise and business ... The company continues to pursue the integration of edtech and tourism&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.kspost.biz/en-us/articles/3520&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw09SEYDnAWIrPAecgI3n5ri",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-29T05:31:34Z",
-      "category": "Product"
-    },
-    {
-      "title": "Glorang Raises $6.7M to Expand Podo and Gguge - SaasRise",
-      "summary": "South Korean edtech company Glorang has raised about $6.7 million, or 9 billion won, according to WOWTALE, which reported the round on December 23&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.saasrise.com/news/glorang-raises-6-7m-in-funding-8aatsw&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1o58R-pmx4ABsZrijhADMO",
-      "source": "Google Alert - Edtech Company",
-      "published": "2026-12-29T00:54:58Z",
-      "category": "Funding"
     },
     {
       "title": "ScrollEd wants to turn textbooks into TikTok",
