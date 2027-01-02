@@ -1,12 +1,20 @@
 {
-  "updated_at": "2027-01-02 01:01 UTC",
+  "updated_at": "2027-01-02 15:00 UTC",
   "summary": {
-    "Funding": 6,
+    "Funding": 5,
     "Acquisition": 2,
     "Product": 2,
-    "Startup": 5
+    "Startup": 4
   },
   "articles": [
+    {
+      "title": "Edtech Funding Falls 39% YoY To $91 Mn In 2026 - Inc42",
+      "summary": "The sector still has a sizeable pool of high-value companies, with seven unicorns and eight soonicorns. Five of these soonicorns have valuations of at&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw3lRAdXr6hxElUgwdS3nv6b",
+      "source": "Google Alert - Edtech Company",
+      "published": "2027-01-02T05:20:25Z",
+      "category": "Funding"
+    },
     {
       "title": "Uzbek venture capital fund Imkon invests in Startup Garage edtech and fintech companies",
       "summary": "Uzbekistan-based venture capital fund Imkon Ventures has invested in Startup Garage portfolio companies focused on early-stage education and&nbsp;...",
@@ -14,30 +22,6 @@
       "source": "Google Alert - Edtech Company",
       "published": "2027-01-01T16:48:38Z",
       "category": "Startup"
-    },
-    {
-      "title": "Week 53: Africa and Middle East Startups Raise $3.45M in Funding, Led by Xtrac - Techloy",
-      "summary": "The week's disclosed deals also included an Egyptian edtech company, a Nigerian fintech startup and a Saudi healthtech platform, reflecting&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.techloy.com/week-53-africa-middle-east-startup-funding/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw0ij8jaeA-U0aN9J4q1nSuS",
-      "source": "Google Alert - Edtech Company",
-      "published": "2027-01-01T11:00:06Z",
-      "category": "Funding"
-    },
-    {
-      "title": "Space is taking off, edtech is finding its feet | The Morning Context",
-      "summary": "While India's space startups are attracting capital and moving towards commercialisation, edtech companies are rethinking their business models&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://themorningcontext.com/internet/space-is-taking-off-edtech-is-finding-its-feet%3FshowComment%3Dtrue&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1WeGw9V9HWVL78_eZNNJo4",
-      "source": "Google Alert - Edtech Company",
-      "published": "2027-01-01T07:16:28Z",
-      "category": "Startup"
-    },
-    {
-      "title": "Masai School Lines Up ₹47 Crore Funding as Revenue Doubles - Digital Learning",
-      "summary": "... co-founder and CEO Prateek Shukla, as the edtech company lines up &middot; News &middot; Masai School Lines Up ₹47 Crore Funding as Revenue Doubles &middot; Union&nbsp;...",
-      "link": "https://www.google.com/url?rct=j&sa=t&url=https://digitallearning.eletsonline.com/2026/12/masai-school-funding-round/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw1ZQU0oLlXquE3VM0DqchD4",
-      "source": "Google Alert - Edtech Company",
-      "published": "2027-01-01T01:45:13Z",
-      "category": "Funding"
     },
     {
       "title": "ScrollEd wants to turn textbooks into TikTok",
