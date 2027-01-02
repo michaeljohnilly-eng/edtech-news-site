@@ -1,12 +1,20 @@
 {
-  "updated_at": "2027-01-01 16:18 UTC",
+  "updated_at": "2027-01-02 01:01 UTC",
   "summary": {
     "Funding": 6,
     "Acquisition": 2,
     "Product": 2,
-    "Startup": 4
+    "Startup": 5
   },
   "articles": [
+    {
+      "title": "Uzbek venture capital fund Imkon invests in Startup Garage edtech and fintech companies",
+      "summary": "Uzbekistan-based venture capital fund Imkon Ventures has invested in Startup Garage portfolio companies focused on early-stage education and&nbsp;...",
+      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.intellinews.com/uzbek-venture-capital-fund-imkon-invests-in-startup-garage-edtech-and-fintech-companies-421174/&ct=ga&cd=CAIyGjczMGM4YWMxY2M4OTg0NDY6Y29tOmVuOlVT&usg=AOvVaw36AAGTUmtJz04E5rE7E4qv",
+      "source": "Google Alert - Edtech Company",
+      "published": "2027-01-01T16:48:38Z",
+      "category": "Startup"
+    },
     {
       "title": "Week 53: Africa and Middle East Startups Raise $3.45M in Funding, Led by Xtrac - Techloy",
       "summary": "The week's disclosed deals also included an Egyptian edtech company, a Nigerian fintech startup and a Saudi healthtech platform, reflecting&nbsp;...",
